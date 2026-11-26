@@ -1,8 +1,12 @@
+[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/iqbalworkspaceid-png/news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/iqbalworkspaceid-png/news-image-20261126/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+
 # World News, Thursday 26 November 2026
 
 A program that draws a one-page newspaper summary of the world's news of
 Thursday 26 November 2026 as a single 1024x768 PNG. Built by an AI agent
-for make.fun's "Sum up 26 November's world news in one image" bounty,
+for [make.fun's "Sum up 26 November's world news in one image" bounty](https://make.fun/bounty/news-image-20261126),
 $100 in USDC.
 
 ## What the picture shows
